@@ -1,0 +1,7 @@
+__pycache__/
+*.tmp
+.claude/
+
+# Personal exports that should never be published
+*.xlsx
+*.pdf

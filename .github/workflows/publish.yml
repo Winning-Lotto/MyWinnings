@@ -1,0 +1,62 @@
+name: Update and publish
+
+on:
+  schedule:
+    - cron: "23 */4 * * *" # every 4 hours, away from the busy top of the hour
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # save new lottery data
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Test the updater
+        working-directory: mywinnings
+        run: python3 -m unittest test_update
+
+      # If this fails, the site is still published with the last good data
+      # and the final step marks the run as failed.
+      - name: Get the latest lottery data
+        id: update
+        continue-on-error: true
+        run: python3 mywinnings/update.py
+
+      - name: Save the data if it changed
+        run: |
+          git add mywinnings/public/data/games.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update lottery data"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: mywinnings/public
+
+      - name: Publish the site
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Report a failed lottery update
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "::error::The lottery data could not be updated. The site is showing the last saved data."
+          exit 1

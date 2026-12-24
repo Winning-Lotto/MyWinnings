@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>MyWinnings</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f2b93b'/><path d='M8 23V9l8 8 8-8v14' fill='none' stroke='%231b1a17' stroke-width='3.5'/></svg>">
+<meta name="description" content="See which Texas Lottery scratch ticket games still have top prizes left.">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">MyWinnings</a>
+  <p id="asof"></p>
+</header>
+<main>
+  <section id="home">
+    <h1>Texas scratch tickets</h1>
+    <nav class="tabs" aria-label="Views">
+      <a href="#/" id="tab-games">All games</a>
+      <a href="#/rankings" id="tab-rankings">Rankings</a>
+    </nav>
+    <form id="filters" role="search">
+      <label class="search"><span>Game name or number</span>
+        <input id="q" type="search" autocomplete="off" placeholder="Try 2782"></label>
+      <label><span>Ticket price</span><select id="price"><option value="">Any price</option></select></label>
+      <label id="sort-field"><span>Sort by</span><select id="sort">
+        <option value="name">Name</option>
+        <option value="prize">Biggest top prize</option>
+        <option value="price">Lowest ticket price</option>
+        <option value="newest">Newest</option>
+      </select></label>
+      <label class="check" id="left-field"><input id="left" type="checkbox"> <span>Top prizes left only</span></label>
+    </form>
+    <p id="note" class="note"></p>
+    <p id="count" class="count" role="status"></p>
+    <ol id="list" class="list"></ol>
+  </section>
+  <section id="game" hidden></section>
+  <p id="error" class="error" role="alert" hidden></p>
+</main>
+<footer>
+  <p>Prize counts come from the <a id="source" rel="noopener" target="_blank">Texas Lottery</a>. Confirm them there before relying on them. MyWinnings is not affiliated with the Texas Lottery.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
