@@ -10,6 +10,7 @@ const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicag
 let games = [];
 let listScroll = 0;
 let shown = "";
+let scanned = ""; // game number just read from a ticket's barcode
 
 // Text is always added as text, never as HTML, because names come from another site.
 function el(tag, props = {}, ...children) {
@@ -83,7 +84,9 @@ function renderGame(number) {
     return;
   }
   const fact = (name, value) => el("div", {}, el("dt", { textContent: name }), el("dd", { textContent: value }));
-  $("game").replaceChildren(back, el("h1", { textContent: game.name }), flags(game) ?? "",
+  const check = scanned === number ? el("p", { className: "scanned", textContent: `Scanned as game ${number}. Check that it matches the number printed on your ticket.` }) : "";
+  scanned = "";
+  $("game").replaceChildren(back, check, el("h1", { textContent: game.name }), flags(game) ?? "",
     el("dl", { className: "facts" }, fact("Game number", game.number), fact("Ticket price", money(game.price)),
       fact(game.upcoming ? "Starts" : "Started", day(game.start))),
     ...game.prizes.map(p => el("div", { className: "tier" },
@@ -138,5 +141,20 @@ async function load() {
     $("error").hidden = false;
   }
 }
+
+// Shows an Install button only when the browser says the app can be installed.
+let installPrompt = null;
+addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPrompt = event;
+  $("install").hidden = false;
+});
+addEventListener("appinstalled", () => { $("install").hidden = true; });
+$("install").addEventListener("click", () => {
+  installPrompt.prompt();
+  $("install").hidden = true; // each prompt can be used only once
+});
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(console.error);
 
 load();

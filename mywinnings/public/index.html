@@ -21,6 +21,10 @@
 <main>
   <section id="home">
     <h1>Texas scratch tickets</h1>
+    <div class="actions">
+      <button id="scan" class="primary" type="button">Scan ticket</button>
+      <button id="install" type="button" hidden>Install app</button>
+    </div>
     <nav class="tabs" aria-label="Views">
       <a href="#/" id="tab-games">All games</a>
       <a href="#/rankings" id="tab-rankings">Rankings</a>
@@ -47,6 +51,13 @@
 <footer>
   <p>Prize counts come from the <a id="source" rel="noopener" target="_blank">Texas Lottery</a>. Confirm them there before relying on them. MyWinnings is not affiliated with the Texas Lottery.</p>
 </footer>
+<dialog id="scanner" aria-labelledby="scan-title">
+  <h2 id="scan-title">Scan ticket</h2>
+  <video id="scan-video" muted playsinline></video>
+  <p id="scan-message" role="status"></p>
+  <button id="scan-close" type="button">Close</button>
+</dialog>
 <script src="app.js"></script>
+<script src="scan.js"></script>
 </body>
 </html>
