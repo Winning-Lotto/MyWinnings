@@ -1,8 +1,9 @@
-"""Download the Texas Lottery scratch ticket table and save it as public/data/games.json.
+"""Download the Texas Lottery scratch ticket tables and save them as public/data/games.json.
 
 Uses only the Python standard library. If the page cannot be read or looks wrong,
 the previously saved data is left alone.
 """
+import csv
 import json
 import os
 import re
@@ -12,9 +13,12 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 SOURCE = "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/print.html"
+PRIZES = "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/scratchoff.csv"
 OUTPUT = Path(__file__).resolve().parent / "public" / "data" / "games.json"
 HEADERS = ["Game Number", "Start Date", "Ticket Price", "", "Game Name",
            "Prize Amount", "Prizes Printed", "Prizes Claimed"]
+PRIZE_HEADERS = ["Game Number", "Game Name", "Game Close Date", "Ticket Price",
+                 "Prize Level", "Total Prizes in Level", "Prizes Claimed"]
 
 
 class PageParser(HTMLParser):
@@ -94,10 +98,53 @@ def parse(html):
     return {"asOf": as_of, "source": SOURCE, "games": games}
 
 
-def update():
-    request = urllib.request.Request(SOURCE, headers={"User-Agent": "Mozilla/5.0 (compatible; ScratchTicketChecker/1.0)"})
+def add_all_prizes(data, text):
+    """Replace each game's top prizes with every prize level from the lottery's CSV file.
+
+    The newest games are not in that file yet, so they keep only their top prizes.
+    """
+    rows = [row for row in csv.reader(text.splitlines()) if row]
+    if len(rows) < 3 or rows[1] != PRIZE_HEADERS:
+        raise ValueError("The prize file is empty or its columns have changed")
+    match = re.search(r"as of (\d{1,2}/\d{1,2}/\d{4})", rows[0][0])
+    if not match or datetime.strptime(match.group(1), "%m/%d/%Y").date().isoformat() != data["asOf"]:
+        raise ValueError(f"The prize file is not from {data['asOf']}: {rows[0]}")
+
+    levels, totals = {}, {}
+    for row in rows[2:]:
+        if len(row) != len(PRIZE_HEADERS):
+            raise ValueError(f"Unexpected row in the prize file: {row}")
+        number, _, _, _, level, printed, claimed = row
+        if level == "TOTAL":
+            totals[number] = to_int(printed)
+            continue
+        prize = {"amount": to_int(level), "printed": to_int(printed),
+                 "claimed": to_int(claimed) if claimed else None}
+        if (prize["claimed"] or 0) > prize["printed"]:
+            raise ValueError(f"More prizes claimed than printed: {row}")
+        levels.setdefault(number, []).append(prize)
+
+    for game in data["games"]:
+        prizes = levels.get(game["number"])
+        game["complete"] = prizes is not None
+        if prizes is None:
+            continue
+        if sum(p["printed"] for p in prizes) != totals.get(game["number"]):
+            raise ValueError(f"Game {game['number']} is missing prize levels")
+        if any(p not in prizes for p in game["prizes"]):
+            raise ValueError(f"The two lottery sources disagree about game {game['number']}")
+        game["prizes"] = sorted(prizes, key=lambda p: -p["amount"])
+
+
+def download(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ScratchTicketChecker/1.0)"})
     with urllib.request.urlopen(request, timeout=30) as response:
-        data = parse(response.read().decode("utf-8"))
+        return response.read().decode("utf-8")
+
+
+def update():
+    data = parse(download(SOURCE))
+    add_all_prizes(data, download(PRIZES))
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     temporary = OUTPUT.with_suffix(".tmp")
     temporary.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")

@@ -63,8 +63,12 @@ function row(game, rank) {
   return el("li", {}, link);
 }
 
+// The game number at the start of a typed number or a ticket's barcode, or "" for other text.
+const ticketNumber = text => text.replace(/[\s#-]/g, "").match(/^(\d{4})\d*$/)?.[1] ?? "";
+
 function renderList(ranking) {
-  const query = $("q").value.trim().toLowerCase().replace(/^#/, "");
+  const text = $("q").value;
+  const query = ticketNumber(text) || text.trim().toLowerCase().replace(/^#/, "");
   const price = $("price").value;
   const found = games.filter(g =>
     (!query || g.number.includes(query) || g.name.toLowerCase().includes(query)) &&
@@ -73,6 +77,24 @@ function renderList(ranking) {
   found.sort(sorts[ranking ? "share" : $("sort").value]);
   $("list").replaceChildren(...found.map((g, i) => row(g, ranking ? i + 1 : 0)));
   $("count").textContent = found.length ? `${found.length} ${found.length === 1 ? "game" : "games"}` : "No games match. Try a different name, number or price.";
+}
+
+// Opens the game in the search box. A barcode scanner types there like a keyboard.
+let typing;
+function openTicket() {
+  clearTimeout(typing);
+  const text = $("q").value;
+  const number = ticketNumber(text);
+  if (!number) return;
+  $("q").value = ""; // ready for the next ticket
+  if (games.some(g => g.number === number)) {
+    if (text.length > 5) scanned = number; // longer than a typed number, with or without "#"
+    $("q").blur();
+    location.hash = "#/game/" + number;
+  } else {
+    renderList(shown === "rankings");
+    $("count").textContent = `Game ${number} isn't listed. Check the number printed on the ticket, then try again.`;
+  }
 }
 
 function renderGame(number) {
@@ -93,7 +115,7 @@ function renderGame(number) {
       el("div", { className: "head" }, el("h2", { textContent: money(p.amount) }), el("strong", { textContent: `${count(p.left)} left` })),
       meter(p.share),
       el("p", { textContent: `${count(p.printed)} printed, ${p.claimed == null ? "no claims reported" : count(p.claimed) + " claimed"}` }))),
-    el("p", { className: "note", textContent: "“Left” means not yet claimed. A winning ticket may already be sold. Smaller prizes aren't listed here." }));
+    el("p", { className: "note", textContent: "“Left” means not yet claimed. A winning ticket may already be sold. " + (game.complete ? "" : "Smaller prizes aren't available for this game yet.") }));
 }
 
 function route() {
@@ -132,7 +154,17 @@ async function load() {
       $("price").append(el("option", { value: price, textContent: money(price) }));
     addEventListener("hashchange", route);
     $("filters").addEventListener("input", () => renderList(shown === "rankings"));
-    $("filters").addEventListener("submit", e => e.preventDefault());
+    $("filters").addEventListener("submit", e => { e.preventDefault(); openTicket(); });
+    $("q").addEventListener("input", () => {
+      clearTimeout(typing);
+      typing = setTimeout(openTicket, 300); // waits until the scanner has typed the whole barcode
+    });
+    $("keys").addEventListener("click", () => {
+      const names = $("q").inputMode === "numeric";
+      $("q").inputMode = names ? "text" : "numeric";
+      $("keys").textContent = names ? "Use number pad" : "Search by name";
+      $("q").focus();
+    });
     route();
   } catch (error) {
     console.error(error);

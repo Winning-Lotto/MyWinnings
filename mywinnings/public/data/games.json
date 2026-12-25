@@ -23,8 +23,44 @@
      "amount": 2000,
      "printed": 256,
      "claimed": 74
+    },
+    {
+     "amount": 500,
+     "printed": 10476,
+     "claimed": 3628
+    },
+    {
+     "amount": 200,
+     "printed": 123293,
+     "claimed": 42398
+    },
+    {
+     "amount": 150,
+     "printed": 64749,
+     "claimed": 22266
+    },
+    {
+     "amount": 100,
+     "printed": 690781,
+     "claimed": 238176
+    },
+    {
+     "amount": 50,
+     "printed": 788958,
+     "claimed": 272519
+    },
+    {
+     "amount": 40,
+     "printed": 690950,
+     "claimed": 238109
+    },
+    {
+     "amount": 20,
+     "printed": 1973738,
+     "claimed": 669145
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2782",
@@ -47,8 +83,34 @@
      "amount": 1000,
      "printed": 207,
      "claimed": 35
+    },
+    {
+     "amount": 500,
+     "printed": 5110,
+     "claimed": 969
+    },
+    {
+     "amount": 200,
+     "printed": 75318,
+     "claimed": 14424
+    },
+    {
+     "amount": 100,
+     "printed": 367170,
+     "claimed": 71145
+    },
+    {
+     "amount": 40,
+     "printed": 489415,
+     "claimed": 92648
+    },
+    {
+     "amount": 20,
+     "printed": 672882,
+     "claimed": 126457
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2796",
@@ -72,7 +134,8 @@
      "printed": 333,
      "claimed": null
     }
-   ]
+   ],
+   "complete": false
   },
   {
    "number": "2678",
@@ -95,8 +158,14 @@
      "amount": 200,
      "printed": 99302,
      "claimed": 43322
+    },
+    {
+     "amount": 100,
+     "printed": 397274,
+     "claimed": 170432
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2794",
@@ -120,7 +189,8 @@
      "printed": 780,
      "claimed": null
     }
-   ]
+   ],
+   "complete": false
   },
   {
    "number": "2668",
@@ -143,8 +213,49 @@
      "amount": 1000,
      "printed": 2032,
      "claimed": 1671
+    },
+    {
+     "amount": 500,
+     "printed": 3719,
+     "claimed": 3123
+    },
+    {
+     "amount": 200,
+     "printed": 22149,
+     "claimed": 18797
+    },
+    {
+     "amount": 100,
+     "printed": 135237,
+     "claimed": 114494
+    },
+    {
+     "amount": 80,
+     "printed": 83953,
+     "claimed": 71356
+    },
+    {
+     "amount": 50,
+     "printed": 447865,
+     "claimed": 378924
+    },
+    {
+     "amount": 30,
+     "printed": 1567555,
+     "claimed": 1324118
+    },
+    {
+     "amount": 20,
+     "printed": 1567547,
+     "claimed": 1318717
+    },
+    {
+     "amount": 10,
+     "printed": 2463136,
+     "claimed": 2020330
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2624",
@@ -167,8 +278,34 @@
      "amount": 1000,
      "printed": 5691,
      "claimed": 4134
+    },
+    {
+     "amount": 500,
+     "printed": 103290,
+     "claimed": 76431
+    },
+    {
+     "amount": 200,
+     "printed": 181127,
+     "claimed": 134048
+    },
+    {
+     "amount": 150,
+     "printed": 301981,
+     "claimed": 222864
+    },
+    {
+     "amount": 100,
+     "printed": 453117,
+     "claimed": 334674
+    },
+    {
+     "amount": 50,
+     "printed": 603854,
+     "claimed": 444526
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2627",
@@ -191,8 +328,34 @@
      "amount": 2500,
      "printed": 2825,
      "claimed": 1178
+    },
+    {
+     "amount": 1000,
+     "printed": 37116,
+     "claimed": 15480
+    },
+    {
+     "amount": 500,
+     "printed": 374050,
+     "claimed": 161539
+    },
+    {
+     "amount": 300,
+     "printed": 187035,
+     "claimed": 80605
+    },
+    {
+     "amount": 200,
+     "printed": 280463,
+     "claimed": 119553
+    },
+    {
+     "amount": 150,
+     "printed": 561184,
+     "claimed": 238972
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2665",
@@ -215,8 +378,34 @@
      "amount": 2500,
      "printed": 8277,
      "claimed": 4545
+    },
+    {
+     "amount": 1000,
+     "printed": 24037,
+     "claimed": 13151
+    },
+    {
+     "amount": 500,
+     "printed": 188129,
+     "claimed": 104929
+    },
+    {
+     "amount": 400,
+     "printed": 187928,
+     "claimed": 104770
+    },
+    {
+     "amount": 250,
+     "printed": 188129,
+     "claimed": 104568
+    },
+    {
+     "amount": 200,
+     "printed": 847331,
+     "claimed": 470787
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2650",
@@ -240,7 +429,8 @@
      "printed": 816361,
      "claimed": 358868
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2791",
@@ -263,8 +453,34 @@
      "amount": 50,
      "printed": 35570,
      "claimed": 3724
+    },
+    {
+     "amount": 25,
+     "printed": 23014,
+     "claimed": 2274
+    },
+    {
+     "amount": 20,
+     "printed": 107092,
+     "claimed": 10962
+    },
+    {
+     "amount": 15,
+     "printed": 160708,
+     "claimed": 15938
+    },
+    {
+     "amount": 10,
+     "printed": 442030,
+     "claimed": 43568
+    },
+    {
+     "amount": 5,
+     "printed": 495181,
+     "claimed": 46972
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2795",
@@ -288,7 +504,8 @@
      "printed": 102,
      "claimed": null
     }
-   ]
+   ],
+   "complete": false
   },
   {
    "number": "2793",
@@ -312,7 +529,8 @@
      "printed": 403,
      "claimed": null
     }
-   ]
+   ],
+   "complete": false
   },
   {
    "number": "2746",
@@ -335,8 +553,44 @@
      "amount": 1000,
      "printed": 25,
      "claimed": 3
+    },
+    {
+     "amount": 500,
+     "printed": 3412,
+     "claimed": 503
+    },
+    {
+     "amount": 200,
+     "printed": 22863,
+     "claimed": 3508
+    },
+    {
+     "amount": 100,
+     "printed": 81935,
+     "claimed": 12771
+    },
+    {
+     "amount": 50,
+     "printed": 245895,
+     "claimed": 38373
+    },
+    {
+     "amount": 30,
+     "printed": 327851,
+     "claimed": 50693
+    },
+    {
+     "amount": 20,
+     "printed": 532628,
+     "claimed": 82402
+    },
+    {
+     "amount": 10,
+     "printed": 901643,
+     "claimed": 135695
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2713",
@@ -359,8 +613,44 @@
      "amount": 2000,
      "printed": 115,
      "claimed": 67
+    },
+    {
+     "amount": 500,
+     "printed": 881,
+     "claimed": 588
+    },
+    {
+     "amount": 200,
+     "printed": 15015,
+     "claimed": 10123
+    },
+    {
+     "amount": 100,
+     "printed": 116898,
+     "claimed": 78742
+    },
+    {
+     "amount": 50,
+     "printed": 472544,
+     "claimed": 317655
+    },
+    {
+     "amount": 30,
+     "printed": 354144,
+     "claimed": 237483
+    },
+    {
+     "amount": 20,
+     "printed": 826316,
+     "claimed": 552597
+    },
+    {
+     "amount": 10,
+     "printed": 1180617,
+     "claimed": 780271
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2714",
@@ -383,8 +673,39 @@
      "amount": 2000,
      "printed": 176,
      "claimed": 111
+    },
+    {
+     "amount": 500,
+     "printed": 6537,
+     "claimed": 4257
+    },
+    {
+     "amount": 200,
+     "printed": 46728,
+     "claimed": 30358
+    },
+    {
+     "amount": 100,
+     "printed": 427807,
+     "claimed": 278140
+    },
+    {
+     "amount": 50,
+     "printed": 285297,
+     "claimed": 185030
+    },
+    {
+     "amount": 40,
+     "printed": 356634,
+     "claimed": 231503
+    },
+    {
+     "amount": 20,
+     "printed": 713264,
+     "claimed": 459739
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2613",
@@ -407,8 +728,44 @@
      "amount": 10000,
      "printed": 51,
      "claimed": 18
+    },
+    {
+     "amount": 2000,
+     "printed": 259,
+     "claimed": 96
+    },
+    {
+     "amount": 500,
+     "printed": 8256,
+     "claimed": 3527
+    },
+    {
+     "amount": 200,
+     "printed": 102652,
+     "claimed": 43977
+    },
+    {
+     "amount": 100,
+     "printed": 327446,
+     "claimed": 140358
+    },
+    {
+     "amount": 50,
+     "printed": 523815,
+     "claimed": 224680
+    },
+    {
+     "amount": 30,
+     "printed": 458485,
+     "claimed": 195012
+    },
+    {
+     "amount": 20,
+     "printed": 982465,
+     "claimed": 416258
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2735",
@@ -431,8 +788,44 @@
      "amount": 60,
      "printed": 1235,
      "claimed": 706
+    },
+    {
+     "amount": 30,
+     "printed": 5058,
+     "claimed": 2952
+    },
+    {
+     "amount": 20,
+     "printed": 108498,
+     "claimed": 60746
+    },
+    {
+     "amount": 10,
+     "printed": 135690,
+     "claimed": 77890
+    },
+    {
+     "amount": 6,
+     "printed": 189989,
+     "claimed": 102325
+    },
+    {
+     "amount": 3,
+     "printed": 325327,
+     "claimed": 178852
+    },
+    {
+     "amount": 2,
+     "printed": 1084759,
+     "claimed": 531525
+    },
+    {
+     "amount": 1,
+     "printed": 1627470,
+     "claimed": 840506
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2783",
@@ -455,8 +848,44 @@
      "amount": 300,
      "printed": 1679,
      "claimed": 326
+    },
+    {
+     "amount": 100,
+     "printed": 3460,
+     "claimed": 688
+    },
+    {
+     "amount": 60,
+     "printed": 27446,
+     "claimed": 5444
+    },
+    {
+     "amount": 20,
+     "printed": 90800,
+     "claimed": 17557
+    },
+    {
+     "amount": 15,
+     "printed": 72655,
+     "claimed": 13975
+    },
+    {
+     "amount": 10,
+     "printed": 145238,
+     "claimed": 27635
+    },
+    {
+     "amount": 5,
+     "printed": 580979,
+     "claimed": 107163
+    },
+    {
+     "amount": 2,
+     "printed": 944203,
+     "claimed": 166439
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2711",
@@ -479,8 +908,54 @@
      "amount": 300,
      "printed": 708,
      "claimed": 304
+    },
+    {
+     "amount": 150,
+     "printed": 2713,
+     "claimed": 1139
+    },
+    {
+     "amount": 90,
+     "printed": 10772,
+     "claimed": 4554
+    },
+    {
+     "amount": 45,
+     "printed": 17217,
+     "claimed": 7355
+    },
+    {
+     "amount": 30,
+     "printed": 103266,
+     "claimed": 43451
+    },
+    {
+     "amount": 20,
+     "printed": 240691,
+     "claimed": 101918
+    },
+    {
+     "amount": 15,
+     "printed": 516273,
+     "claimed": 216760
+    },
+    {
+     "amount": 10,
+     "printed": 619463,
+     "claimed": 259656
+    },
+    {
+     "amount": 5,
+     "printed": 688271,
+     "claimed": 283065
+    },
+    {
+     "amount": 3,
+     "printed": 1720521,
+     "claimed": 700635
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2762",
@@ -503,8 +978,59 @@
      "amount": 10000,
      "printed": 68,
      "claimed": 2
+    },
+    {
+     "amount": 5000,
+     "printed": 479,
+     "claimed": 29
+    },
+    {
+     "amount": 1000,
+     "printed": 1724,
+     "claimed": 85
+    },
+    {
+     "amount": 500,
+     "printed": 40939,
+     "claimed": 2697
+    },
+    {
+     "amount": 300,
+     "printed": 51346,
+     "claimed": 3414
+    },
+    {
+     "amount": 250,
+     "printed": 205019,
+     "claimed": 13586
+    },
+    {
+     "amount": 200,
+     "printed": 204907,
+     "claimed": 13596
+    },
+    {
+     "amount": 150,
+     "printed": 409965,
+     "claimed": 27416
+    },
+    {
+     "amount": 100,
+     "printed": 409886,
+     "claimed": 27533
+    },
+    {
+     "amount": 75,
+     "printed": 410044,
+     "claimed": 27147
+    },
+    {
+     "amount": 50,
+     "printed": 820009,
+     "claimed": 54127
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2659",
@@ -527,8 +1053,59 @@
      "amount": 10000,
      "printed": 67,
      "claimed": 50
+    },
+    {
+     "amount": 5000,
+     "printed": 472,
+     "claimed": 407
+    },
+    {
+     "amount": 1000,
+     "printed": 1688,
+     "claimed": 1458
+    },
+    {
+     "amount": 500,
+     "printed": 40169,
+     "claimed": 35551
+    },
+    {
+     "amount": 300,
+     "printed": 50226,
+     "claimed": 44567
+    },
+    {
+     "amount": 250,
+     "printed": 200822,
+     "claimed": 177632
+    },
+    {
+     "amount": 200,
+     "printed": 200842,
+     "claimed": 177767
+    },
+    {
+     "amount": 150,
+     "printed": 401588,
+     "claimed": 355073
+    },
+    {
+     "amount": 100,
+     "printed": 401591,
+     "claimed": 354913
+    },
+    {
+     "amount": 75,
+     "printed": 401585,
+     "claimed": 354619
+    },
+    {
+     "amount": 50,
+     "printed": 803173,
+     "claimed": 708902
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2632",
@@ -551,8 +1128,49 @@
      "amount": 1000,
      "printed": 624,
      "claimed": 590
+    },
+    {
+     "amount": 500,
+     "printed": 4528,
+     "claimed": 4367
+    },
+    {
+     "amount": 200,
+     "printed": 9264,
+     "claimed": 8927
+    },
+    {
+     "amount": 100,
+     "printed": 54903,
+     "claimed": 52806
+    },
+    {
+     "amount": 50,
+     "printed": 167391,
+     "claimed": 161173
+    },
+    {
+     "amount": 40,
+     "printed": 95659,
+     "claimed": 91200
+    },
+    {
+     "amount": 30,
+     "printed": 191325,
+     "claimed": 180957
+    },
+    {
+     "amount": 20,
+     "printed": 628592,
+     "claimed": 596837
+    },
+    {
+     "amount": 10,
+     "printed": 1393947,
+     "claimed": 1316910
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2745",
@@ -575,8 +1193,44 @@
      "amount": 500,
      "printed": 2180,
      "claimed": 1268
+    },
+    {
+     "amount": 250,
+     "printed": 7662,
+     "claimed": 4511
+    },
+    {
+     "amount": 100,
+     "printed": 16162,
+     "claimed": 9519
+    },
+    {
+     "amount": 50,
+     "printed": 42280,
+     "claimed": 24918
+    },
+    {
+     "amount": 20,
+     "printed": 309310,
+     "claimed": 179577
+    },
+    {
+     "amount": 15,
+     "printed": 270733,
+     "claimed": 156993
+    },
+    {
+     "amount": 10,
+     "printed": 347844,
+     "claimed": 200736
+    },
+    {
+     "amount": 5,
+     "printed": 695852,
+     "claimed": 392711
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2704",
@@ -599,8 +1253,39 @@
      "amount": 500,
      "printed": 500,
      "claimed": 113
+    },
+    {
+     "amount": 100,
+     "printed": 19717,
+     "claimed": 4656
+    },
+    {
+     "amount": 50,
+     "printed": 66642,
+     "claimed": 15628
+    },
+    {
+     "amount": 20,
+     "printed": 133284,
+     "claimed": 30696
+    },
+    {
+     "amount": 15,
+     "printed": 133284,
+     "claimed": 30432
+    },
+    {
+     "amount": 10,
+     "printed": 366515,
+     "claimed": 82325
+    },
+    {
+     "amount": 5,
+     "printed": 533168,
+     "claimed": 114922
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2667",
@@ -623,8 +1308,64 @@
      "amount": 500,
      "printed": 2036,
      "claimed": 1597
+    },
+    {
+     "amount": 400,
+     "printed": 1720,
+     "claimed": 1336
+    },
+    {
+     "amount": 300,
+     "printed": 2034,
+     "claimed": 1565
+    },
+    {
+     "amount": 200,
+     "printed": 3896,
+     "claimed": 3022
+    },
+    {
+     "amount": 100,
+     "printed": 57728,
+     "claimed": 45083
+    },
+    {
+     "amount": 50,
+     "printed": 184345,
+     "claimed": 144674
+    },
+    {
+     "amount": 30,
+     "printed": 57767,
+     "claimed": 45254
+    },
+    {
+     "amount": 25,
+     "printed": 346762,
+     "claimed": 269065
+    },
+    {
+     "amount": 20,
+     "printed": 288930,
+     "claimed": 223795
+    },
+    {
+     "amount": 15,
+     "printed": 404589,
+     "claimed": 311596
+    },
+    {
+     "amount": 10,
+     "printed": 924841,
+     "claimed": 703867
+    },
+    {
+     "amount": 5,
+     "printed": 1792084,
+     "claimed": 1352870
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2430",
@@ -647,8 +1388,39 @@
      "amount": 500,
      "printed": 2537,
      "claimed": 1701
+    },
+    {
+     "amount": 100,
+     "printed": 66501,
+     "claimed": 44643
+    },
+    {
+     "amount": 50,
+     "printed": 336757,
+     "claimed": 225188
+    },
+    {
+     "amount": 20,
+     "printed": 403915,
+     "claimed": 269405
+    },
+    {
+     "amount": 15,
+     "printed": 807963,
+     "claimed": 537213
+    },
+    {
+     "amount": 10,
+     "printed": 1346695,
+     "claimed": 890562
+    },
+    {
+     "amount": 5,
+     "printed": 1750840,
+     "claimed": 1128325
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2757",
@@ -671,8 +1443,59 @@
      "amount": 1000,
      "printed": 93,
      "claimed": 24
+    },
+    {
+     "amount": 500,
+     "printed": 934,
+     "claimed": 259
+    },
+    {
+     "amount": 200,
+     "printed": 10172,
+     "claimed": 2945
+    },
+    {
+     "amount": 50,
+     "printed": 91610,
+     "claimed": 26496
+    },
+    {
+     "amount": 20,
+     "printed": 195310,
+     "claimed": 55489
+    },
+    {
+     "amount": 15,
+     "printed": 195310,
+     "claimed": 55827
+    },
+    {
+     "amount": 10,
+     "printed": 488243,
+     "claimed": 135722
+    },
+    {
+     "amount": 8,
+     "printed": 97622,
+     "claimed": 27038
+    },
+    {
+     "amount": 5,
+     "printed": 293062,
+     "claimed": 80835
+    },
+    {
+     "amount": 4,
+     "printed": 1367170,
+     "claimed": 372832
+    },
+    {
+     "amount": 2,
+     "printed": 2343720,
+     "claimed": 622207
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2647",
@@ -695,8 +1518,59 @@
      "amount": 500,
      "printed": 913,
      "claimed": 653
+    },
+    {
+     "amount": 100,
+     "printed": 3625,
+     "claimed": 2559
+    },
+    {
+     "amount": 50,
+     "printed": 14326,
+     "claimed": 9966
+    },
+    {
+     "amount": 30,
+     "printed": 22706,
+     "claimed": 16041
+    },
+    {
+     "amount": 20,
+     "printed": 144968,
+     "claimed": 101958
+    },
+    {
+     "amount": 15,
+     "printed": 181147,
+     "claimed": 129686
+    },
+    {
+     "amount": 10,
+     "printed": 289962,
+     "claimed": 201774
+    },
+    {
+     "amount": 6,
+     "printed": 434904,
+     "claimed": 300752
+    },
+    {
+     "amount": 5,
+     "printed": 870000,
+     "claimed": 606049
+    },
+    {
+     "amount": 3,
+     "printed": 652246,
+     "claimed": 441170
+    },
+    {
+     "amount": 2,
+     "printed": 1812218,
+     "claimed": 1227879
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2662",
@@ -719,8 +1593,44 @@
      "amount": 500,
      "printed": 2110,
      "claimed": 1134
+    },
+    {
+     "amount": 100,
+     "printed": 40298,
+     "claimed": 21370
+    },
+    {
+     "amount": 50,
+     "printed": 99461,
+     "claimed": 52862
+    },
+    {
+     "amount": 20,
+     "printed": 298297,
+     "claimed": 158011
+    },
+    {
+     "amount": 15,
+     "printed": 347883,
+     "claimed": 183654
+    },
+    {
+     "amount": 10,
+     "printed": 1192980,
+     "claimed": 625520
+    },
+    {
+     "amount": 5,
+     "printed": 1391852,
+     "claimed": 718927
+    },
+    {
+     "amount": 3,
+     "printed": 2734034,
+     "claimed": 1345508
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2775",
@@ -743,8 +1653,39 @@
      "amount": 500,
      "printed": 591,
      "claimed": 350
+    },
+    {
+     "amount": 100,
+     "printed": 14345,
+     "claimed": 8550
+    },
+    {
+     "amount": 50,
+     "printed": 67840,
+     "claimed": 40949
+    },
+    {
+     "amount": 25,
+     "printed": 135680,
+     "claimed": 81472
+    },
+    {
+     "amount": 15,
+     "printed": 192234,
+     "claimed": 114028
+    },
+    {
+     "amount": 10,
+     "printed": 293947,
+     "claimed": 172237
+    },
+    {
+     "amount": 5,
+     "printed": 508582,
+     "claimed": 290285
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2689",
@@ -767,8 +1708,34 @@
      "amount": 1000,
      "printed": 506,
      "claimed": 284
+    },
+    {
+     "amount": 500,
+     "printed": 62975,
+     "claimed": 37869
+    },
+    {
+     "amount": 300,
+     "printed": 71890,
+     "claimed": 43161
+    },
+    {
+     "amount": 200,
+     "printed": 250121,
+     "claimed": 151044
+    },
+    {
+     "amount": 100,
+     "printed": 562893,
+     "claimed": 339463
+    },
+    {
+     "amount": 50,
+     "printed": 499843,
+     "claimed": 300452
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2754",
@@ -791,8 +1758,39 @@
      "amount": 500,
      "printed": 280,
      "claimed": 102
+    },
+    {
+     "amount": 100,
+     "printed": 6632,
+     "claimed": 2437
+    },
+    {
+     "amount": 50,
+     "printed": 68821,
+     "claimed": 25288
+    },
+    {
+     "amount": 20,
+     "printed": 396370,
+     "claimed": 142946
+    },
+    {
+     "amount": 15,
+     "printed": 396330,
+     "claimed": 142591
+    },
+    {
+     "amount": 10,
+     "printed": 506378,
+     "claimed": 180591
+    },
+    {
+     "amount": 5,
+     "printed": 1232988,
+     "claimed": 429532
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2772",
@@ -815,8 +1813,44 @@
      "amount": 100,
      "printed": 3710,
      "claimed": 1490
+    },
+    {
+     "amount": 50,
+     "printed": 11871,
+     "claimed": 4689
+    },
+    {
+     "amount": 30,
+     "printed": 12444,
+     "claimed": 4893
+    },
+    {
+     "amount": 20,
+     "printed": 160970,
+     "claimed": 63579
+    },
+    {
+     "amount": 10,
+     "printed": 210500,
+     "claimed": 81895
+    },
+    {
+     "amount": 5,
+     "printed": 396706,
+     "claimed": 150991
+    },
+    {
+     "amount": 3,
+     "printed": 495056,
+     "claimed": 183396
+    },
+    {
+     "amount": 2,
+     "printed": 878981,
+     "claimed": 321589
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2707",
@@ -839,8 +1873,49 @@
      "amount": 300,
      "printed": 2812,
      "claimed": 136
+    },
+    {
+     "amount": 100,
+     "printed": 9629,
+     "claimed": 479
+    },
+    {
+     "amount": 60,
+     "printed": 7669,
+     "claimed": 383
+    },
+    {
+     "amount": 40,
+     "printed": 14564,
+     "claimed": 761
+    },
+    {
+     "amount": 20,
+     "printed": 60631,
+     "claimed": 2980
+    },
+    {
+     "amount": 10,
+     "printed": 217475,
+     "claimed": 10411
+    },
+    {
+     "amount": 6,
+     "printed": 205347,
+     "claimed": 9419
+    },
+    {
+     "amount": 3,
+     "printed": 652288,
+     "claimed": 28580
+    },
+    {
+     "amount": 2,
+     "printed": 1112159,
+     "claimed": 46967
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2715",
@@ -863,8 +1938,24 @@
      "amount": 20,
      "printed": 110077,
      "claimed": 63792
+    },
+    {
+     "amount": 10,
+     "printed": 220188,
+     "claimed": 126107
+    },
+    {
+     "amount": 5,
+     "printed": 587116,
+     "claimed": 331333
+    },
+    {
+     "amount": 2,
+     "printed": 954072,
+     "claimed": 524741
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2779",
@@ -887,8 +1978,44 @@
      "amount": 50,
      "printed": 756,
      "claimed": 388
+    },
+    {
+     "amount": 40,
+     "printed": 2745,
+     "claimed": 1376
+    },
+    {
+     "amount": 20,
+     "printed": 39577,
+     "claimed": 19895
+    },
+    {
+     "amount": 10,
+     "printed": 69190,
+     "claimed": 33957
+    },
+    {
+     "amount": 5,
+     "printed": 79100,
+     "claimed": 37419
+    },
+    {
+     "amount": 4,
+     "printed": 247168,
+     "claimed": 114766
+    },
+    {
+     "amount": 2,
+     "printed": 533342,
+     "claimed": 239837
+    },
+    {
+     "amount": 1,
+     "printed": 1008194,
+     "claimed": 436018
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2677",
@@ -911,8 +2038,39 @@
      "amount": 2000,
      "printed": 1019,
      "claimed": 662
+    },
+    {
+     "amount": 500,
+     "printed": 46836,
+     "claimed": 31687
+    },
+    {
+     "amount": 400,
+     "printed": 65950,
+     "claimed": 44675
+    },
+    {
+     "amount": 250,
+     "printed": 77490,
+     "claimed": 52498
+    },
+    {
+     "amount": 150,
+     "printed": 290734,
+     "claimed": 196715
+    },
+    {
+     "amount": 100,
+     "printed": 406919,
+     "claimed": 275132
+    },
+    {
+     "amount": 50,
+     "printed": 348790,
+     "claimed": 235351
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2780",
@@ -935,8 +2093,44 @@
      "amount": 500,
      "printed": 878,
      "claimed": 447
+    },
+    {
+     "amount": 250,
+     "printed": 1318,
+     "claimed": 665
+    },
+    {
+     "amount": 100,
+     "printed": 17023,
+     "claimed": 8448
+    },
+    {
+     "amount": 50,
+     "printed": 68917,
+     "claimed": 34500
+    },
+    {
+     "amount": 25,
+     "printed": 132322,
+     "claimed": 65027
+    },
+    {
+     "amount": 20,
+     "printed": 132499,
+     "claimed": 64712
+    },
+    {
+     "amount": 10,
+     "printed": 496255,
+     "claimed": 237538
+    },
+    {
+     "amount": 5,
+     "printed": 744171,
+     "claimed": 345115
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2755",
@@ -959,8 +2153,34 @@
      "amount": 500,
      "printed": 1159,
      "claimed": 581
+    },
+    {
+     "amount": 100,
+     "printed": 20954,
+     "claimed": 10431
+    },
+    {
+     "amount": 50,
+     "printed": 42891,
+     "claimed": 21097
+    },
+    {
+     "amount": 20,
+     "printed": 145940,
+     "claimed": 71467
+    },
+    {
+     "amount": 10,
+     "printed": 656742,
+     "claimed": 316651
+    },
+    {
+     "amount": 5,
+     "printed": 583736,
+     "claimed": 275325
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2739",
@@ -983,8 +2203,44 @@
      "amount": 500,
      "printed": 1672,
      "claimed": 1388
+    },
+    {
+     "amount": 100,
+     "printed": 3491,
+     "claimed": 2932
+    },
+    {
+     "amount": 50,
+     "printed": 26596,
+     "claimed": 22185
+    },
+    {
+     "amount": 20,
+     "printed": 91160,
+     "claimed": 75675
+    },
+    {
+     "amount": 15,
+     "printed": 73037,
+     "claimed": 60246
+    },
+    {
+     "amount": 10,
+     "printed": 145870,
+     "claimed": 118975
+    },
+    {
+     "amount": 5,
+     "printed": 583889,
+     "claimed": 472326
+    },
+    {
+     "amount": 2,
+     "printed": 948597,
+     "claimed": 745624
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2718",
@@ -1007,8 +2263,44 @@
      "amount": 1000,
      "printed": 72,
      "claimed": 6
+    },
+    {
+     "amount": 500,
+     "printed": 901,
+     "claimed": 65
+    },
+    {
+     "amount": 300,
+     "printed": 971,
+     "claimed": 74
+    },
+    {
+     "amount": 100,
+     "printed": 22526,
+     "claimed": 1604
+    },
+    {
+     "amount": 50,
+     "printed": 489777,
+     "claimed": 36207
+    },
+    {
+     "amount": 30,
+     "printed": 326467,
+     "claimed": 23926
+    },
+    {
+     "amount": 20,
+     "printed": 543855,
+     "claimed": 39271
+    },
+    {
+     "amount": 10,
+     "printed": 761826,
+     "claimed": 53705
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2721",
@@ -1031,8 +2323,49 @@
      "amount": 1000,
      "printed": 1526,
      "claimed": 245
+    },
+    {
+     "amount": 500,
+     "printed": 5023,
+     "claimed": 827
+    },
+    {
+     "amount": 200,
+     "printed": 65261,
+     "claimed": 10889
+    },
+    {
+     "amount": 100,
+     "printed": 298968,
+     "claimed": 50040
+    },
+    {
+     "amount": 50,
+     "printed": 602786,
+     "claimed": 100574
+    },
+    {
+     "amount": 30,
+     "printed": 1808358,
+     "claimed": 301645
+    },
+    {
+     "amount": 20,
+     "printed": 1205572,
+     "claimed": 199912
+    },
+    {
+     "amount": 15,
+     "printed": 1205176,
+     "claimed": 197278
+    },
+    {
+     "amount": 10,
+     "printed": 3315917,
+     "claimed": 539915
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2676",
@@ -1055,8 +2388,49 @@
      "amount": 1000,
      "printed": 1263,
      "claimed": 1139
+    },
+    {
+     "amount": 500,
+     "printed": 4186,
+     "claimed": 3896
+    },
+    {
+     "amount": 200,
+     "printed": 54383,
+     "claimed": 50420
+    },
+    {
+     "amount": 100,
+     "printed": 252885,
+     "claimed": 234628
+    },
+    {
+     "amount": 50,
+     "printed": 501740,
+     "claimed": 464494
+    },
+    {
+     "amount": 30,
+     "printed": 1505220,
+     "claimed": 1396696
+    },
+    {
+     "amount": 20,
+     "printed": 1003480,
+     "claimed": 927490
+    },
+    {
+     "amount": 15,
+     "printed": 1003846,
+     "claimed": 916587
+    },
+    {
+     "amount": 10,
+     "printed": 2759021,
+     "claimed": 2512233
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2587",
@@ -1079,8 +2453,39 @@
      "amount": 10000,
      "printed": 162,
      "claimed": 79
+    },
+    {
+     "amount": 5000,
+     "printed": 2314,
+     "claimed": 1275
+    },
+    {
+     "amount": 1000,
+     "printed": 54123,
+     "claimed": 29392
+    },
+    {
+     "amount": 500,
+     "printed": 301489,
+     "claimed": 168263
+    },
+    {
+     "amount": 300,
+     "printed": 100437,
+     "claimed": 55851
+    },
+    {
+     "amount": 200,
+     "printed": 602484,
+     "claimed": 333670
+    },
+    {
+     "amount": 100,
+     "printed": 803862,
+     "claimed": 444674
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2768",
@@ -1103,8 +2508,49 @@
      "amount": 1000,
      "printed": 102,
      "claimed": 49
+    },
+    {
+     "amount": 500,
+     "printed": 1424,
+     "claimed": 746
+    },
+    {
+     "amount": 200,
+     "printed": 2912,
+     "claimed": 1499
+    },
+    {
+     "amount": 100,
+     "printed": 27941,
+     "claimed": 14508
+    },
+    {
+     "amount": 50,
+     "printed": 149438,
+     "claimed": 77533
+    },
+    {
+     "amount": 25,
+     "printed": 149400,
+     "claimed": 77173
+    },
+    {
+     "amount": 20,
+     "printed": 448352,
+     "claimed": 230577
+    },
+    {
+     "amount": 10,
+     "printed": 709807,
+     "claimed": 357913
+    },
+    {
+     "amount": 5,
+     "printed": 1158249,
+     "claimed": 567454
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2769",
@@ -1127,8 +2573,44 @@
      "amount": 1000,
      "printed": 206,
      "claimed": 97
+    },
+    {
+     "amount": 500,
+     "printed": 1701,
+     "claimed": 846
+    },
+    {
+     "amount": 200,
+     "printed": 16196,
+     "claimed": 8262
+    },
+    {
+     "amount": 100,
+     "printed": 73862,
+     "claimed": 37475
+    },
+    {
+     "amount": 50,
+     "printed": 202658,
+     "claimed": 103252
+    },
+    {
+     "amount": 30,
+     "printed": 446069,
+     "claimed": 226039
+    },
+    {
+     "amount": 20,
+     "printed": 567753,
+     "claimed": 284282
+    },
+    {
+     "amount": 10,
+     "printed": 810939,
+     "claimed": 401013
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2771",
@@ -1151,8 +2633,44 @@
      "amount": 5000,
      "printed": 56,
      "claimed": 16
+    },
+    {
+     "amount": 1000,
+     "printed": 307,
+     "claimed": 106
+    },
+    {
+     "amount": 500,
+     "printed": 38372,
+     "claimed": 13627
+    },
+    {
+     "amount": 350,
+     "printed": 42572,
+     "claimed": 15150
+    },
+    {
+     "amount": 250,
+     "printed": 65464,
+     "claimed": 23136
+    },
+    {
+     "amount": 150,
+     "printed": 345854,
+     "claimed": 123078
+    },
+    {
+     "amount": 100,
+     "printed": 403314,
+     "claimed": 142562
+    },
+    {
+     "amount": 50,
+     "printed": 518611,
+     "claimed": 182776
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2770",
@@ -1175,8 +2693,39 @@
      "amount": 1000,
      "printed": 253,
      "claimed": 100
+    },
+    {
+     "amount": 500,
+     "printed": 3823,
+     "claimed": 1724
+    },
+    {
+     "amount": 200,
+     "printed": 62124,
+     "claimed": 27295
+    },
+    {
+     "amount": 100,
+     "printed": 244479,
+     "claimed": 108145
+    },
+    {
+     "amount": 50,
+     "printed": 305730,
+     "claimed": 134221
+    },
+    {
+     "amount": 40,
+     "printed": 488770,
+     "claimed": 214947
+    },
+    {
+     "amount": 20,
+     "printed": 672458,
+     "claimed": 293120
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2784",
@@ -1199,8 +2748,34 @@
      "amount": 500,
      "printed": 343,
      "claimed": 104
+    },
+    {
+     "amount": 100,
+     "printed": 17294,
+     "claimed": 5214
+    },
+    {
+     "amount": 50,
+     "printed": 68508,
+     "claimed": 20719
+    },
+    {
+     "amount": 20,
+     "printed": 137016,
+     "claimed": 40768
+    },
+    {
+     "amount": 10,
+     "printed": 616636,
+     "claimed": 179194
+    },
+    {
+     "amount": 5,
+     "printed": 547936,
+     "claimed": 153107
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2733",
@@ -1223,8 +2798,39 @@
      "amount": 1000,
      "printed": 276,
      "claimed": 136
+    },
+    {
+     "amount": 500,
+     "printed": 7748,
+     "claimed": 4102
+    },
+    {
+     "amount": 100,
+     "printed": 133012,
+     "claimed": 70518
+    },
+    {
+     "amount": 50,
+     "printed": 163802,
+     "claimed": 86664
+    },
+    {
+     "amount": 30,
+     "printed": 327604,
+     "claimed": 172794
+    },
+    {
+     "amount": 20,
+     "printed": 573378,
+     "claimed": 302001
+    },
+    {
+     "amount": 10,
+     "printed": 900755,
+     "claimed": 464722
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2748",
@@ -1247,8 +2853,49 @@
      "amount": 1000,
      "printed": 1522,
      "claimed": 101
+    },
+    {
+     "amount": 500,
+     "printed": 5655,
+     "claimed": 468
+    },
+    {
+     "amount": 200,
+     "printed": 67611,
+     "claimed": 5130
+    },
+    {
+     "amount": 100,
+     "printed": 310858,
+     "claimed": 23342
+    },
+    {
+     "amount": 50,
+     "printed": 611792,
+     "claimed": 45956
+    },
+    {
+     "amount": 30,
+     "printed": 1835376,
+     "claimed": 137815
+    },
+    {
+     "amount": 20,
+     "printed": 1223584,
+     "claimed": 90919
+    },
+    {
+     "amount": 15,
+     "printed": 1223642,
+     "claimed": 89847
+    },
+    {
+     "amount": 10,
+     "printed": 3364769,
+     "claimed": 244305
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2669",
@@ -1271,8 +2918,49 @@
      "amount": 1000,
      "printed": 1735,
      "claimed": 1494
+    },
+    {
+     "amount": 500,
+     "printed": 6337,
+     "claimed": 5559
+    },
+    {
+     "amount": 200,
+     "printed": 76080,
+     "claimed": 66568
+    },
+    {
+     "amount": 100,
+     "printed": 354588,
+     "claimed": 310344
+    },
+    {
+     "amount": 50,
+     "printed": 689191,
+     "claimed": 602389
+    },
+    {
+     "amount": 30,
+     "printed": 2067573,
+     "claimed": 1810900
+    },
+    {
+     "amount": 20,
+     "printed": 1378382,
+     "claimed": 1202464
+    },
+    {
+     "amount": 15,
+     "printed": 1378579,
+     "claimed": 1186911
+    },
+    {
+     "amount": 10,
+     "printed": 3790255,
+     "claimed": 3254173
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2722",
@@ -1295,8 +2983,34 @@
      "amount": 1000,
      "printed": 185,
      "claimed": 119
+    },
+    {
+     "amount": 500,
+     "printed": 3084,
+     "claimed": 1970
+    },
+    {
+     "amount": 200,
+     "printed": 71653,
+     "claimed": 46338
+    },
+    {
+     "amount": 100,
+     "printed": 291191,
+     "claimed": 189954
+    },
+    {
+     "amount": 50,
+     "printed": 582417,
+     "claimed": 378152
+    },
+    {
+     "amount": 20,
+     "printed": 629764,
+     "claimed": 406630
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2764",
@@ -1319,8 +3033,59 @@
      "amount": 5000,
      "printed": 343,
      "claimed": 65
+    },
+    {
+     "amount": 1000,
+     "printed": 2581,
+     "claimed": 570
+    },
+    {
+     "amount": 500,
+     "printed": 12035,
+     "claimed": 2915
+    },
+    {
+     "amount": 250,
+     "printed": 66748,
+     "claimed": 16098
+    },
+    {
+     "amount": 200,
+     "printed": 185051,
+     "claimed": 44515
+    },
+    {
+     "amount": 150,
+     "printed": 205886,
+     "claimed": 49693
+    },
+    {
+     "amount": 100,
+     "printed": 919945,
+     "claimed": 221674
+    },
+    {
+     "amount": 50,
+     "printed": 1028071,
+     "claimed": 248346
+    },
+    {
+     "amount": 40,
+     "printed": 514059,
+     "claimed": 124227
+    },
+    {
+     "amount": 30,
+     "printed": 1799106,
+     "claimed": 432855
+    },
+    {
+     "amount": 20,
+     "printed": 3084150,
+     "claimed": 738222
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2653",
@@ -1343,8 +3108,59 @@
      "amount": 5000,
      "printed": 328,
      "claimed": 314
+    },
+    {
+     "amount": 1000,
+     "printed": 2415,
+     "claimed": 2280
+    },
+    {
+     "amount": 500,
+     "printed": 11290,
+     "claimed": 10898
+    },
+    {
+     "amount": 250,
+     "printed": 63014,
+     "claimed": 60892
+    },
+    {
+     "amount": 200,
+     "printed": 174386,
+     "claimed": 167901
+    },
+    {
+     "amount": 150,
+     "printed": 193706,
+     "claimed": 186791
+    },
+    {
+     "amount": 100,
+     "printed": 866645,
+     "claimed": 834387
+    },
+    {
+     "amount": 50,
+     "printed": 968409,
+     "claimed": 935822
+    },
+    {
+     "amount": 40,
+     "printed": 484034,
+     "claimed": 467338
+    },
+    {
+     "amount": 30,
+     "printed": 1695038,
+     "claimed": 1633401
+    },
+    {
+     "amount": 20,
+     "printed": 2904374,
+     "claimed": 2793358
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2695",
@@ -1367,8 +3183,39 @@
      "amount": 2000,
      "printed": 149,
      "claimed": 38
+    },
+    {
+     "amount": 500,
+     "printed": 4061,
+     "claimed": 1144
+    },
+    {
+     "amount": 200,
+     "printed": 67719,
+     "claimed": 19390
+    },
+    {
+     "amount": 100,
+     "printed": 303611,
+     "claimed": 87344
+    },
+    {
+     "amount": 75,
+     "printed": 121494,
+     "claimed": 34784
+    },
+    {
+     "amount": 40,
+     "printed": 486024,
+     "claimed": 139339
+    },
+    {
+     "amount": 20,
+     "printed": 607233,
+     "claimed": 171579
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2730",
@@ -1391,8 +3238,34 @@
      "amount": 500,
      "printed": 15412,
      "claimed": 6868
+    },
+    {
+     "amount": 300,
+     "printed": 127869,
+     "claimed": 57197
+    },
+    {
+     "amount": 150,
+     "printed": 204963,
+     "claimed": 91336
+    },
+    {
+     "amount": 100,
+     "printed": 410035,
+     "claimed": 182830
+    },
+    {
+     "amount": 50,
+     "printed": 573722,
+     "claimed": 254725
+    },
+    {
+     "amount": 30,
+     "printed": 983286,
+     "claimed": 434868
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2736",
@@ -1415,8 +3288,49 @@
      "amount": 1000,
      "printed": 103,
      "claimed": 60
+    },
+    {
+     "amount": 500,
+     "printed": 862,
+     "claimed": 542
+    },
+    {
+     "amount": 200,
+     "printed": 4222,
+     "claimed": 2593
+    },
+    {
+     "amount": 100,
+     "printed": 21507,
+     "claimed": 13179
+    },
+    {
+     "amount": 50,
+     "printed": 135382,
+     "claimed": 82643
+    },
+    {
+     "amount": 25,
+     "printed": 135382,
+     "claimed": 82499
+    },
+    {
+     "amount": 20,
+     "printed": 236927,
+     "claimed": 144572
+    },
+    {
+     "amount": 10,
+     "printed": 812278,
+     "claimed": 489254
+    },
+    {
+     "amount": 5,
+     "printed": 1015400,
+     "claimed": 598507
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2738",
@@ -1439,8 +3353,44 @@
      "amount": 20000,
      "printed": 20,
      "claimed": 13
+    },
+    {
+     "amount": 2000,
+     "printed": 257,
+     "claimed": 172
+    },
+    {
+     "amount": 500,
+     "printed": 4299,
+     "claimed": 2883
+    },
+    {
+     "amount": 200,
+     "printed": 58204,
+     "claimed": 38940
+    },
+    {
+     "amount": 100,
+     "printed": 128439,
+     "claimed": 85817
+    },
+    {
+     "amount": 50,
+     "printed": 359514,
+     "claimed": 238750
+    },
+    {
+     "amount": 40,
+     "printed": 308053,
+     "claimed": 204386
+    },
+    {
+     "amount": 20,
+     "printed": 513205,
+     "claimed": 339005
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2737",
@@ -1463,8 +3413,49 @@
      "amount": 10000,
      "printed": 8,
      "claimed": 6
+    },
+    {
+     "amount": 1000,
+     "printed": 191,
+     "claimed": 138
+    },
+    {
+     "amount": 500,
+     "printed": 1270,
+     "claimed": 907
+    },
+    {
+     "amount": 200,
+     "printed": 12727,
+     "claimed": 9085
+    },
+    {
+     "amount": 100,
+     "printed": 96977,
+     "claimed": 69418
+    },
+    {
+     "amount": 50,
+     "printed": 152688,
+     "claimed": 109410
+    },
+    {
+     "amount": 30,
+     "printed": 343712,
+     "claimed": 246027
+    },
+    {
+     "amount": 20,
+     "printed": 458090,
+     "claimed": 326768
+    },
+    {
+     "amount": 10,
+     "printed": 801781,
+     "claimed": 562566
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2717",
@@ -1487,8 +3478,39 @@
      "amount": 500,
      "printed": 538,
      "claimed": 335
+    },
+    {
+     "amount": 250,
+     "printed": 2172,
+     "claimed": 1372
+    },
+    {
+     "amount": 100,
+     "printed": 12164,
+     "claimed": 7491
+    },
+    {
+     "amount": 50,
+     "printed": 34220,
+     "claimed": 21240
+    },
+    {
+     "amount": 25,
+     "printed": 91490,
+     "claimed": 56343
+    },
+    {
+     "amount": 15,
+     "printed": 559437,
+     "claimed": 341143
+    },
+    {
+     "amount": 5,
+     "printed": 502356,
+     "claimed": 296092
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2747",
@@ -1511,8 +3533,54 @@
      "amount": 1000,
      "printed": 15,
      "claimed": 14
+    },
+    {
+     "amount": 500,
+     "printed": 649,
+     "claimed": 574
+    },
+    {
+     "amount": 200,
+     "printed": 2132,
+     "claimed": 1918
+    },
+    {
+     "amount": 100,
+     "printed": 10641,
+     "claimed": 9436
+    },
+    {
+     "amount": 50,
+     "printed": 44878,
+     "claimed": 40374
+    },
+    {
+     "amount": 25,
+     "printed": 67994,
+     "claimed": 60074
+    },
+    {
+     "amount": 20,
+     "printed": 169676,
+     "claimed": 149932
+    },
+    {
+     "amount": 15,
+     "printed": 113123,
+     "claimed": 99524
+    },
+    {
+     "amount": 10,
+     "printed": 339575,
+     "claimed": 297267
+    },
+    {
+     "amount": 5,
+     "printed": 509108,
+     "claimed": 433426
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2776",
@@ -1535,8 +3603,44 @@
      "amount": 100,
      "printed": 2009,
      "claimed": 852
+    },
+    {
+     "amount": 50,
+     "printed": 5019,
+     "claimed": 2124
+    },
+    {
+     "amount": 30,
+     "printed": 7470,
+     "claimed": 3196
+    },
+    {
+     "amount": 20,
+     "printed": 31989,
+     "claimed": 13314
+    },
+    {
+     "amount": 10,
+     "printed": 71985,
+     "claimed": 29434
+    },
+    {
+     "amount": 5,
+     "printed": 223971,
+     "claimed": 87736
+    },
+    {
+     "amount": 4,
+     "printed": 231725,
+     "claimed": 91005
+    },
+    {
+     "amount": 2,
+     "printed": 408043,
+     "claimed": 155400
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2725",
@@ -1559,8 +3663,39 @@
      "amount": 1000,
      "printed": 201,
      "claimed": 96
+    },
+    {
+     "amount": 500,
+     "printed": 9163,
+     "claimed": 4553
+    },
+    {
+     "amount": 200,
+     "printed": 84141,
+     "claimed": 41647
+    },
+    {
+     "amount": 100,
+     "printed": 193821,
+     "claimed": 95901
+    },
+    {
+     "amount": 50,
+     "printed": 489737,
+     "claimed": 242313
+    },
+    {
+     "amount": 40,
+     "printed": 183489,
+     "claimed": 90679
+    },
+    {
+     "amount": 20,
+     "printed": 733928,
+     "claimed": 360467
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2661",
@@ -1583,8 +3718,44 @@
      "amount": 3000,
      "printed": 134,
      "claimed": 90
+    },
+    {
+     "amount": 1000,
+     "printed": 1244,
+     "claimed": 804
+    },
+    {
+     "amount": 500,
+     "printed": 9890,
+     "claimed": 6475
+    },
+    {
+     "amount": 200,
+     "printed": 122225,
+     "claimed": 81418
+    },
+    {
+     "amount": 100,
+     "printed": 488578,
+     "claimed": 325631
+    },
+    {
+     "amount": 75,
+     "printed": 183236,
+     "claimed": 121861
+    },
+    {
+     "amount": 50,
+     "printed": 305285,
+     "claimed": 202593
+    },
+    {
+     "amount": 30,
+     "printed": 610777,
+     "claimed": 404625
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2512",
@@ -1607,8 +3778,34 @@
      "amount": 10000,
      "printed": 155,
      "claimed": 16
+    },
+    {
+     "amount": 1000,
+     "printed": 25787,
+     "claimed": 2888
+    },
+    {
+     "amount": 500,
+     "printed": 459042,
+     "claimed": 55497
+    },
+    {
+     "amount": 300,
+     "printed": 458979,
+     "claimed": 54861
+    },
+    {
+     "amount": 200,
+     "printed": 917874,
+     "claimed": 109112
+    },
+    {
+     "amount": 150,
+     "printed": 764703,
+     "claimed": 90281
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2706",
@@ -1631,8 +3828,39 @@
      "amount": 1000,
      "printed": 275,
      "claimed": 149
+    },
+    {
+     "amount": 500,
+     "printed": 3897,
+     "claimed": 2177
+    },
+    {
+     "amount": 200,
+     "printed": 55959,
+     "claimed": 31282
+    },
+    {
+     "amount": 100,
+     "printed": 293490,
+     "claimed": 164183
+    },
+    {
+     "amount": 75,
+     "printed": 97871,
+     "claimed": 54416
+    },
+    {
+     "amount": 50,
+     "printed": 489077,
+     "claimed": 272554
+    },
+    {
+     "amount": 20,
+     "printed": 636025,
+     "claimed": 351822
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2724",
@@ -1655,8 +3883,49 @@
      "amount": 5000,
      "printed": 26,
      "claimed": 16
+    },
+    {
+     "amount": 1000,
+     "printed": 394,
+     "claimed": 227
+    },
+    {
+     "amount": 500,
+     "printed": 2646,
+     "claimed": 1572
+    },
+    {
+     "amount": 200,
+     "printed": 17458,
+     "claimed": 10379
+    },
+    {
+     "amount": 100,
+     "printed": 72523,
+     "claimed": 43217
+    },
+    {
+     "amount": 50,
+     "printed": 276930,
+     "claimed": 165168
+    },
+    {
+     "amount": 30,
+     "printed": 276843,
+     "claimed": 164651
+    },
+    {
+     "amount": 20,
+     "printed": 474627,
+     "claimed": 279512
+    },
+    {
+     "amount": 10,
+     "printed": 949443,
+     "claimed": 558255
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2773",
@@ -1679,8 +3948,39 @@
      "amount": 500,
      "printed": 474,
      "claimed": 309
+    },
+    {
+     "amount": 100,
+     "printed": 20528,
+     "claimed": 13064
+    },
+    {
+     "amount": 50,
+     "printed": 68420,
+     "claimed": 43413
+    },
+    {
+     "amount": 20,
+     "printed": 136840,
+     "claimed": 85943
+    },
+    {
+     "amount": 15,
+     "printed": 136840,
+     "claimed": 85315
+    },
+    {
+     "amount": 10,
+     "printed": 376353,
+     "claimed": 232496
+    },
+    {
+     "amount": 5,
+     "printed": 547274,
+     "claimed": 328816
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2740",
@@ -1703,8 +4003,49 @@
      "amount": 500,
      "printed": 1683,
      "claimed": 847
+    },
+    {
+     "amount": 200,
+     "printed": 4468,
+     "claimed": 2221
+    },
+    {
+     "amount": 100,
+     "printed": 46657,
+     "claimed": 23230
+    },
+    {
+     "amount": 50,
+     "printed": 223383,
+     "claimed": 111273
+    },
+    {
+     "amount": 25,
+     "printed": 447083,
+     "claimed": 222146
+    },
+    {
+     "amount": 20,
+     "printed": 595900,
+     "claimed": 295461
+    },
+    {
+     "amount": 15,
+     "printed": 893933,
+     "claimed": 441885
+    },
+    {
+     "amount": 10,
+     "printed": 893731,
+     "claimed": 438184
+    },
+    {
+     "amount": 5,
+     "printed": 2383734,
+     "claimed": 1119710
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2743",
@@ -1727,8 +4068,44 @@
      "amount": 500,
      "printed": 6077,
      "claimed": 1617
+    },
+    {
+     "amount": 200,
+     "printed": 41781,
+     "claimed": 11292
+    },
+    {
+     "amount": 100,
+     "printed": 255538,
+     "claimed": 68336
+    },
+    {
+     "amount": 50,
+     "printed": 815889,
+     "claimed": 217559
+    },
+    {
+     "amount": 20,
+     "printed": 815889,
+     "claimed": 216532
+    },
+    {
+     "amount": 15,
+     "printed": 815889,
+     "claimed": 215591
+    },
+    {
+     "amount": 10,
+     "printed": 6119173,
+     "claimed": 1601020
+    },
+    {
+     "amount": 5,
+     "printed": 7342990,
+     "claimed": 1867028
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2741",
@@ -1751,8 +4128,64 @@
      "amount": 250,
      "printed": 4581,
      "claimed": 225
+    },
+    {
+     "amount": 80,
+     "printed": 14293,
+     "claimed": 771
+    },
+    {
+     "amount": 50,
+     "printed": 30598,
+     "claimed": 1607
+    },
+    {
+     "amount": 33,
+     "printed": 97792,
+     "claimed": 5201
+    },
+    {
+     "amount": 30,
+     "printed": 204036,
+     "claimed": 10712
+    },
+    {
+     "amount": 20,
+     "printed": 204105,
+     "claimed": 10732
+    },
+    {
+     "amount": 18,
+     "printed": 306200,
+     "claimed": 16293
+    },
+    {
+     "amount": 15,
+     "printed": 611532,
+     "claimed": 32117
+    },
+    {
+     "amount": 10,
+     "printed": 611614,
+     "claimed": 31459
+    },
+    {
+     "amount": 8,
+     "printed": 816038,
+     "claimed": 41904
+    },
+    {
+     "amount": 5,
+     "printed": 1224398,
+     "claimed": 61688
+    },
+    {
+     "amount": 3,
+     "printed": 2855990,
+     "claimed": 139403
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2628",
@@ -1775,8 +4208,64 @@
      "amount": 250,
      "printed": 4891,
      "claimed": 4059
+    },
+    {
+     "amount": 80,
+     "printed": 15227,
+     "claimed": 13407
+    },
+    {
+     "amount": 50,
+     "printed": 32723,
+     "claimed": 28183
+    },
+    {
+     "amount": 33,
+     "printed": 104571,
+     "claimed": 92053
+    },
+    {
+     "amount": 30,
+     "printed": 217898,
+     "claimed": 185920
+    },
+    {
+     "amount": 20,
+     "printed": 217776,
+     "claimed": 188279
+    },
+    {
+     "amount": 18,
+     "printed": 326855,
+     "claimed": 286130
+    },
+    {
+     "amount": 15,
+     "printed": 653747,
+     "claimed": 570728
+    },
+    {
+     "amount": 10,
+     "printed": 653697,
+     "claimed": 560800
+    },
+    {
+     "amount": 8,
+     "printed": 871780,
+     "claimed": 753125
+    },
+    {
+     "amount": 5,
+     "printed": 1307019,
+     "claimed": 1106121
+    },
+    {
+     "amount": 3,
+     "printed": 3050228,
+     "claimed": 2537975
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2781",
@@ -1799,8 +4288,44 @@
      "amount": 1000,
      "printed": 549,
      "claimed": 237
+    },
+    {
+     "amount": 500,
+     "printed": 1908,
+     "claimed": 829
+    },
+    {
+     "amount": 200,
+     "printed": 13239,
+     "claimed": 5681
+    },
+    {
+     "amount": 100,
+     "printed": 79543,
+     "claimed": 34600
+    },
+    {
+     "amount": 50,
+     "printed": 112282,
+     "claimed": 48875
+    },
+    {
+     "amount": 25,
+     "printed": 269544,
+     "claimed": 115578
+    },
+    {
+     "amount": 20,
+     "printed": 381940,
+     "claimed": 163435
+    },
+    {
+     "amount": 10,
+     "printed": 583425,
+     "claimed": 245499
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2774",
@@ -1823,8 +4348,49 @@
      "amount": 10000,
      "printed": 8,
      "claimed": 4
+    },
+    {
+     "amount": 1000,
+     "printed": 206,
+     "claimed": 64
+    },
+    {
+     "amount": 500,
+     "printed": 2849,
+     "claimed": 996
+    },
+    {
+     "amount": 200,
+     "printed": 27075,
+     "claimed": 9012
+    },
+    {
+     "amount": 100,
+     "printed": 108596,
+     "claimed": 36082
+    },
+    {
+     "amount": 50,
+     "printed": 162724,
+     "claimed": 54090
+    },
+    {
+     "amount": 30,
+     "printed": 366233,
+     "claimed": 121468
+    },
+    {
+     "amount": 20,
+     "printed": 488242,
+     "claimed": 160299
+    },
+    {
+     "amount": 10,
+     "printed": 854454,
+     "claimed": 276272
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2749",
@@ -1847,8 +4413,34 @@
      "amount": 1000,
      "printed": 203,
      "claimed": 18
+    },
+    {
+     "amount": 500,
+     "printed": 5071,
+     "claimed": 653
+    },
+    {
+     "amount": 200,
+     "printed": 81449,
+     "claimed": 10120
+    },
+    {
+     "amount": 100,
+     "printed": 304631,
+     "claimed": 38554
+    },
+    {
+     "amount": 50,
+     "printed": 486927,
+     "claimed": 60827
+    },
+    {
+     "amount": 20,
+     "printed": 669875,
+     "claimed": 81994
     }
-   ]
+   ],
+   "complete": true
   },
   {
    "number": "2610",
@@ -1871,8 +4463,34 @@
      "amount": 2000,
      "printed": 228,
      "claimed": 123
+    },
+    {
+     "amount": 500,
+     "printed": 72448,
+     "claimed": 38563
+    },
+    {
+     "amount": 250,
+     "printed": 113303,
+     "claimed": 60450
+    },
+    {
+     "amount": 150,
+     "printed": 169941,
+     "claimed": 90502
+    },
+    {
+     "amount": 100,
+     "printed": 566617,
+     "claimed": 299862
+    },
+    {
+     "amount": 75,
+     "printed": 339468,
+     "claimed": 179444
     }
-   ]
+   ],
+   "complete": true
   }
  ]
 }

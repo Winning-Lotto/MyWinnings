@@ -4,6 +4,8 @@
 // Camera pictures are checked on the phone and are never saved or sent.
 
 const FORMATS = ["itf", "code_128", "code_39", "codabar", "pdf417", "data_matrix", "qr_code"];
+const STRIP = 0.35; // share of the picture's height inside the marked strip
+const HINT = "Line up the barcode inside the yellow box, about 6 to 8 inches from the phone.";
 let camera = null;
 
 // Assumes a ticket barcode starts with the four-digit game number.
@@ -29,8 +31,49 @@ async function createDetector() {
   return formats.length ? new BarcodeDetector({ formats }) : null;
 }
 
+// Small barcodes need zoom, sharp focus and light. Each is used only if the phone offers it.
+async function setUpCamera(track) {
+  const can = track.getCapabilities?.() ?? {};
+  const settings = {}; // sent together, because each request replaces the one before
+  const set = change => track.applyConstraints({ advanced: [Object.assign(settings, change)] }).catch(console.warn);
+  if (can.focusMode?.includes("continuous")) await set({ focusMode: "continuous" });
+  const zoom = $("zoom");
+  const canZoom = can.zoom?.max > can.zoom?.min;
+  $("zoom-field").hidden = !canZoom;
+  if (canZoom) {
+    zoom.min = can.zoom.min;
+    zoom.max = Math.min(can.zoom.max, 5);
+    zoom.step = can.zoom.step || 0.1;
+    zoom.value = 2; // lets the ticket be held far enough away to focus
+    zoom.oninput = () => set({ zoom: Number(zoom.value) });
+    await zoom.oninput();
+  }
+  const light = $("light");
+  light.hidden = !can.torch;
+  light.setAttribute("aria-pressed", "false");
+  light.onclick = async () => {
+    const on = light.getAttribute("aria-pressed") !== "true";
+    await set({ torch: on });
+    light.setAttribute("aria-pressed", String(on));
+  };
+}
+
+// Copies the marked strip at full detail. The screen shows only the middle of the
+// camera's picture, so this first works out which part is visible.
+const strip = document.createElement("canvas");
+function copyStrip(video) {
+  const scale = Math.max(video.clientWidth / video.videoWidth, video.clientHeight / video.videoHeight);
+  const width = Math.round(video.clientWidth / scale);
+  const height = Math.round(video.clientHeight / scale * STRIP);
+  strip.width = width;
+  strip.height = height;
+  strip.getContext("2d").drawImage(video, (video.videoWidth - width) / 2, (video.videoHeight - height) / 2, width, height, 0, 0, width, height);
+  return strip;
+}
+
 async function openScanner() {
   const dialog = $("scanner");
+  $("zoom-field").hidden = $("light").hidden = true;
   dialog.showModal();
   scanMessage("Starting the camera…");
   try {
@@ -49,7 +92,9 @@ async function openScanner() {
     camera = stream;
     $("scan-video").srcObject = stream;
     await $("scan-video").play();
-    scanMessage("Hold the ticket's barcode inside the picture.");
+    await setUpCamera(stream.getVideoTracks()[0]);
+    if (camera !== stream) return; // closed during setup
+    scanMessage(HINT);
     await readBarcodes(detector, stream);
   } catch (error) {
     if (!dialog.open) return;
@@ -63,8 +108,13 @@ async function openScanner() {
 
 async function readBarcodes(detector, stream) {
   let previous = "";
+  let stripOnly = false;
+  const started = Date.now();
+  let helped = false;
   while (camera === stream) {
-    const codes = await detector.detect($("scan-video"));
+    // Takes turns: the strip is quick, the whole picture finds codes held elsewhere.
+    stripOnly = !stripOnly;
+    const codes = await detector.detect(stripOnly ? copyStrip($("scan-video")) : $("scan-video"));
     if (camera !== stream) return;
     const texts = codes.map(c => c.rawValue).filter(Boolean);
     const text = texts.find(gameFromBarcode) ?? texts[0];
@@ -80,7 +130,11 @@ async function readBarcodes(detector, stream) {
       scanMessage(`Read “${text.slice(0, 40)}”, which doesn't start with a listed game number. Try another barcode on the ticket, or type the game number.`);
     }
     if (text) previous = text;
-    await new Promise(done => setTimeout(done, 150));
+    else if (!helped && Date.now() - started > 8000) {
+      helped = true;
+      scanMessage("Still looking. Move the ticket slowly back until the lines look sharp, and add light. You can also type the game number.");
+    }
+    await new Promise(done => setTimeout(done, 50));
   }
 }
 

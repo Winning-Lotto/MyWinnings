@@ -27,6 +27,8 @@ form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 form label > span { display: block; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
 .search { grid-column: 1 / -1; }
 input[type=search], select { width: 100%; height: 46px; padding: 0 12px; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+#keys { display: none; min-height: 44px; padding: 0; color: var(--muted); background: none; border: 0; text-decoration: underline; }
+@media (pointer: coarse) { #keys { display: block; } } /* only where there is an on-screen keyboard */
 .check { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; min-height: 44px; }
 .check input { width: 20px; height: 20px; accent-color: var(--gold); }
 form .check > span { margin: 0; font-size: 16px; color: var(--text); }
@@ -68,6 +70,12 @@ dialog { width: min(560px, calc(100vw - 24px)); padding: 16px; color: var(--text
 dialog::backdrop { background: rgb(0 0 0 / .75); }
 dialog h2 { margin: 0 0 12px; font-size: 20px; }
 dialog video { display: block; width: 100%; height: 45vh; object-fit: cover; background: #000; border-radius: 8px; }
+.viewfinder { position: relative; }
+.viewfinder i { position: absolute; inset: 32.5% 0; border: 2px solid #f2b93b; border-radius: 6px; } /* the strip scan.js reads: STRIP */
+#zoom-field { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+#zoom { flex: 1; min-width: 0; height: 44px; accent-color: var(--gold); }
+#light { margin-bottom: 12px; }
+#light[aria-pressed=true] { color: #1b1a17; background: #f2b93b; }
 dialog p { min-height: 3em; margin: 12px 0; overflow-wrap: anywhere; }
 dialog button { width: 100%; }
 footer { color: var(--muted); font-size: 13px; padding-block: 24px 40px; }

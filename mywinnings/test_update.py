@@ -1,6 +1,6 @@
 import unittest
 
-from update import HEADERS, parse
+from update import HEADERS, PRIZE_HEADERS, add_all_prizes, parse
 
 
 def page(rows, headers=HEADERS, date="Scratch Prizes Claimed as of December 22, 2026"):
@@ -36,6 +36,47 @@ class ParseTests(unittest.TestCase):
         for reason, html in bad.items():
             with self.subTest(reason), self.assertRaises(ValueError):
                 parse(html)
+
+
+def prize_file(rows, date="12/22/2026", headers=PRIZE_HEADERS):
+    lines = [[f"Scratch-Off Prizes as of {date}"], headers, *rows]
+    return "\r\n".join(",".join(f'"{c}"' for c in line) for line in lines)
+
+
+def level(amount, printed, claimed, number="2782"):
+    return [number, "Diamond & Deluxe", "", "20", amount, printed, claimed]
+
+
+LEVELS = [level("20", "500", "90"), level("1000", "2207", "1034"),
+          level("1000000", "4", ""), level("TOTAL", "2711", "1124")]
+
+
+class AllPrizesTests(unittest.TestCase):
+    def test_adds_every_level_and_keeps_games_not_in_the_file(self):
+        new = ["2796"] + GAME[1:]
+        data = parse(page([GAME, TIER, new]))
+        add_all_prizes(data, prize_file(LEVELS))
+        first, second = data["games"]
+        self.assertTrue(first["complete"])
+        self.assertEqual(first["prizes"], [
+            {"amount": 1000000, "printed": 4, "claimed": None},
+            {"amount": 1000, "printed": 2207, "claimed": 1034},
+            {"amount": 20, "printed": 500, "claimed": 90}])
+        self.assertFalse(second["complete"])
+        self.assertEqual(len(second["prizes"]), 1)
+
+    def test_rejects_files_that_look_wrong(self):
+        bad = {
+            "empty": "",
+            "another date": prize_file(LEVELS, date="12/21/2026"),
+            "changed columns": prize_file(LEVELS, headers=PRIZE_HEADERS[::-1]),
+            "missing level": prize_file(LEVELS[1:]),
+            "too many claimed": prize_file([level("20", "5", "6")]),
+            "sources disagree": prize_file([level("20", "4", ""), level("TOTAL", "4", "")]),
+        }
+        for reason, text in bad.items():
+            with self.subTest(reason), self.assertRaises(ValueError):
+                add_all_prizes(parse(page([GAME, TIER])), text)
 
 
 if __name__ == "__main__":

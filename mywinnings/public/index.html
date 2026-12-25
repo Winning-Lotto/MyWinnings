@@ -30,8 +30,11 @@
       <a href="#/rankings" id="tab-rankings">Rankings</a>
     </nav>
     <form id="filters" role="search">
-      <label class="search"><span>Game name or number</span>
-        <input id="q" type="search" autocomplete="off" placeholder="Try 2782"></label>
+      <div class="search">
+        <label for="q"><span>Game name or number</span></label>
+        <input id="q" type="search" inputmode="numeric" autocomplete="off" placeholder="Scan or type, such as 2782">
+        <button id="keys" type="button">Search by name</button>
+      </div>
       <label><span>Ticket price</span><select id="price"><option value="">Any price</option></select></label>
       <label id="sort-field"><span>Sort by</span><select id="sort">
         <option value="name">Name</option>
@@ -53,8 +56,10 @@
 </footer>
 <dialog id="scanner" aria-labelledby="scan-title">
   <h2 id="scan-title">Scan ticket</h2>
-  <video id="scan-video" muted playsinline></video>
+  <div class="viewfinder"><video id="scan-video" muted playsinline></video><i aria-hidden="true"></i></div>
   <p id="scan-message" role="status"></p>
+  <label id="zoom-field" hidden><span>Zoom</span><input id="zoom" type="range"></label>
+  <button id="light" type="button" aria-pressed="false" hidden>Light</button>
   <button id="scan-close" type="button">Close</button>
 </dialog>
 <script src="app.js"></script>
