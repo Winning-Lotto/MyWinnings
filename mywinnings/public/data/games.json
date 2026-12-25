@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "source": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/print.html",
  "games": [
   {
@@ -46,7 +46,7 @@
     {
      "amount": 1000,
      "printed": 207,
-     "claimed": 34
+     "claimed": 35
     }
    ]
   },
@@ -84,17 +84,17 @@
     {
      "amount": 1000,
      "printed": 2974,
-     "claimed": 1214
+     "claimed": 1217
     },
     {
      "amount": 500,
      "printed": 23858,
-     "claimed": 10086
+     "claimed": 10155
     },
     {
      "amount": 200,
      "printed": 99302,
-     "claimed": 43060
+     "claimed": 43322
     }
    ]
   },
@@ -142,7 +142,7 @@
     {
      "amount": 1000,
      "printed": 2032,
-     "claimed": 1668
+     "claimed": 1671
     }
    ]
   },
@@ -166,7 +166,7 @@
     {
      "amount": 1000,
      "printed": 5691,
-     "claimed": 4133
+     "claimed": 4134
     }
    ]
   },
@@ -190,7 +190,7 @@
     {
      "amount": 2500,
      "printed": 2825,
-     "claimed": 1177
+     "claimed": 1178
     }
    ]
   },
@@ -214,7 +214,7 @@
     {
      "amount": 2500,
      "printed": 8277,
-     "claimed": 4544
+     "claimed": 4545
     }
    ]
   },
@@ -228,17 +228,17 @@
     {
      "amount": 500,
      "printed": 10176,
-     "claimed": 4489
+     "claimed": 4503
     },
     {
      "amount": 100,
      "printed": 254956,
-     "claimed": 112229
+     "claimed": 112782
     },
     {
      "amount": 50,
      "printed": 816361,
-     "claimed": 357000
+     "claimed": 358868
     }
    ]
   },
@@ -252,17 +252,17 @@
     {
      "amount": 500,
      "printed": 5256,
-     "claimed": 446
+     "claimed": 511
     },
     {
      "amount": 100,
      "printed": 6684,
-     "claimed": 621
+     "claimed": 700
     },
     {
      "amount": 50,
      "printed": 35570,
-     "claimed": 3291
+     "claimed": 3724
     }
    ]
   },
@@ -420,17 +420,17 @@
     {
      "amount": 500,
      "printed": 40,
-     "claimed": 23
+     "claimed": 24
     },
     {
      "amount": 90,
      "printed": 1171,
-     "claimed": 709
+     "claimed": 711
     },
     {
      "amount": 60,
      "printed": 1235,
-     "claimed": 703
+     "claimed": 706
     }
    ]
   },
@@ -454,7 +454,7 @@
     {
      "amount": 300,
      "printed": 1679,
-     "claimed": 311
+     "claimed": 326
     }
    ]
   },
@@ -478,7 +478,7 @@
     {
      "amount": 300,
      "printed": 708,
-     "claimed": 303
+     "claimed": 304
     }
    ]
   },
@@ -574,7 +574,7 @@
     {
      "amount": 500,
      "printed": 2180,
-     "claimed": 1266
+     "claimed": 1268
     }
    ]
   },
@@ -598,7 +598,7 @@
     {
      "amount": 500,
      "printed": 500,
-     "claimed": 108
+     "claimed": 113
     }
    ]
   },
@@ -622,7 +622,7 @@
     {
      "amount": 500,
      "printed": 2036,
-     "claimed": 1594
+     "claimed": 1597
     }
    ]
   },
@@ -646,7 +646,7 @@
     {
      "amount": 500,
      "printed": 2537,
-     "claimed": 1700
+     "claimed": 1701
     }
    ]
   },
@@ -694,7 +694,7 @@
     {
      "amount": 500,
      "printed": 913,
-     "claimed": 650
+     "claimed": 653
     }
    ]
   },
@@ -718,7 +718,7 @@
     {
      "amount": 500,
      "printed": 2110,
-     "claimed": 1129
+     "claimed": 1134
     }
    ]
   },
@@ -742,7 +742,7 @@
     {
      "amount": 500,
      "printed": 591,
-     "claimed": 347
+     "claimed": 350
     }
    ]
   },
@@ -814,7 +814,7 @@
     {
      "amount": 100,
      "printed": 3710,
-     "claimed": 1473
+     "claimed": 1490
     }
    ]
   },
@@ -838,7 +838,7 @@
     {
      "amount": 300,
      "printed": 2812,
-     "claimed": 113
+     "claimed": 136
     }
    ]
   },
@@ -852,17 +852,17 @@
     {
      "amount": 200,
      "printed": 7609,
-     "claimed": 4424
+     "claimed": 4426
     },
     {
      "amount": 50,
      "printed": 22971,
-     "claimed": 13263
+     "claimed": 13280
     },
     {
      "amount": 20,
      "printed": 110077,
-     "claimed": 63731
+     "claimed": 63792
     }
    ]
   },
@@ -876,17 +876,17 @@
     {
      "amount": 500,
      "printed": 57,
-     "claimed": 34
+     "claimed": 36
     },
     {
      "amount": 100,
      "printed": 2246,
-     "claimed": 1132
+     "claimed": 1160
     },
     {
      "amount": 50,
      "printed": 756,
-     "claimed": 377
+     "claimed": 388
     }
    ]
   },
@@ -934,7 +934,7 @@
     {
      "amount": 500,
      "printed": 878,
-     "claimed": 433
+     "claimed": 447
     }
    ]
   },
@@ -958,7 +958,7 @@
     {
      "amount": 500,
      "printed": 1159,
-     "claimed": 579
+     "claimed": 581
     }
    ]
   },
@@ -982,7 +982,7 @@
     {
      "amount": 500,
      "printed": 1672,
-     "claimed": 1387
+     "claimed": 1388
     }
    ]
   },
@@ -1126,7 +1126,7 @@
     {
      "amount": 1000,
      "printed": 206,
-     "claimed": 96
+     "claimed": 97
     }
    ]
   },
@@ -1198,7 +1198,7 @@
     {
      "amount": 500,
      "printed": 343,
-     "claimed": 103
+     "claimed": 104
     }
    ]
   },
@@ -1246,7 +1246,7 @@
     {
      "amount": 1000,
      "printed": 1522,
-     "claimed": 100
+     "claimed": 101
     }
    ]
   },
@@ -1390,7 +1390,7 @@
     {
      "amount": 500,
      "printed": 15412,
-     "claimed": 6839
+     "claimed": 6868
     }
    ]
   },
@@ -1486,7 +1486,7 @@
     {
      "amount": 500,
      "printed": 538,
-     "claimed": 333
+     "claimed": 335
     }
    ]
   },
@@ -1534,7 +1534,7 @@
     {
      "amount": 100,
      "printed": 2009,
-     "claimed": 840
+     "claimed": 852
     }
    ]
   },
@@ -1678,7 +1678,7 @@
     {
      "amount": 500,
      "printed": 474,
-     "claimed": 308
+     "claimed": 309
     }
    ]
   },
@@ -1702,7 +1702,7 @@
     {
      "amount": 500,
      "printed": 1683,
-     "claimed": 841
+     "claimed": 847
     }
    ]
   },
@@ -1726,7 +1726,7 @@
     {
      "amount": 500,
      "printed": 6077,
-     "claimed": 1609
+     "claimed": 1617
     }
    ]
   },
@@ -1750,7 +1750,7 @@
     {
      "amount": 250,
      "printed": 4581,
-     "claimed": 215
+     "claimed": 225
     }
    ]
   },
@@ -1774,7 +1774,7 @@
     {
      "amount": 250,
      "printed": 4891,
-     "claimed": 4058
+     "claimed": 4059
     }
    ]
   },
