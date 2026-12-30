@@ -1922,7 +1922,7 @@
    "name": "Find $200",
    "price": 2,
    "start": "2026-05-18",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 200,
@@ -3272,7 +3272,7 @@
    "name": "Monaco Cash",
    "price": 5,
    "start": "2026-04-27",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 200000,
