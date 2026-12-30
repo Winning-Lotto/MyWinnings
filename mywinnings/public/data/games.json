@@ -1502,7 +1502,7 @@
    "name": "Cash Line Bingo",
    "price": 2,
    "start": "2025-07-21",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 30000,
@@ -2187,7 +2187,7 @@
    "name": "King of Cash",
    "price": 2,
    "start": "2026-06-15",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 30000,
@@ -2372,7 +2372,7 @@
    "name": "Limited Edition Mega Loteria",
    "price": 10,
    "start": "2025-06-23",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 250000,
@@ -2782,7 +2782,7 @@
    "name": "Mega Cash!",
    "price": 10,
    "start": "2026-06-15",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 250000,
@@ -2967,7 +2967,7 @@
    "name": "Mega Millionaire",
    "price": 20,
    "start": "2026-02-16",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 1000000,
@@ -3397,7 +3397,7 @@
    "name": "Monaco VIP",
    "price": 10,
    "start": "2026-04-27",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 500000,
@@ -3647,7 +3647,7 @@
    "name": "Power 20s",
    "price": 20,
    "start": "2026-03-16",
-   "closing": false,
+   "closing": true,
    "prizes": [
     {
      "amount": 1000000,
